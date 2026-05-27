@@ -1062,3 +1062,143 @@ sdwan:
             vpn512_oob_if_name: GigabitEthernet8
             vpn512_oob_if_description: OOB-mgmt
             vpn512_oob_if_shutdown: false
+    - id: 500
+      routers:
+        - chassis_id: C8K-7F3A9D21-4E8B-11EC-A9B2-0050569E4321
+          tags:
+            - ai_dc_primary
+          configuration_group: dc_hub
+          configuration_group_deploy: true
+          device_variables:
+            system_ip: 10.0.2.1
+            host_name: sd-ai-dc-c8kv-01
+            site_id: 500
+            pseudo_commit_timer: 300
+            system_latitude: 41.8781
+            system_longitude: -87.6298
+            system_location: Chicago-AI-DC
+            timezone: America/Chicago
+            system_description: Chicago AI Data Centre - GPU inferencing hub
+            global_cdp_enable: true
+            global_ip_domain_lookup_enable: true
+            global_lldp_enable: false
+            ntp_server_source_interface: GigabitEthernet1
+            snmp_shutdown: false
+            snmp_contact: netops@acme-mfg.com
+            snmp_location: Chicago-AI-DC
+            vpn0_primary_dns: 172.16.1.254
+            vpn0_secondary_dns: 172.16.2.254
+            vpn0_default_gw1: 172.16.50.254
+            vpn0_default_gw2: 172.16.51.254
+            vpn0_tloc01_if_name: GigabitEthernet1
+            vpn0_tloc01_if_description: tloc01 biz-internet
+            vpn0_tloc01_if_shutdown: false
+            vpn0_tloc01_shaping_rate: 1000000
+            vpn0_tloc01_ipv4_address: 172.16.50.1
+            vpn0_tloc01_ipv4_subnet_mask: 255.255.255.0
+            vpn0_tloc01_tunnel_color: biz-internet
+            vpn0_tloc01_tunnel_restrict: false
+            vpn0_tloc01_tunnel_ipsec_preference: 100
+            vpn0_tloc01_tunnel_weight: 1
+            vpn0_tloc01_tunnel_group: 100
+            vpn0_tloc01_tunnel_vmanage_connection_preference: 5
+            vpn0_tloc02_if_name: GigabitEthernet2
+            vpn0_tloc02_if_description: tloc02 mpls
+            vpn0_tloc02_if_shutdown: false
+            vpn0_tloc02_shaping_rate: 1000000
+            vpn0_tloc02_ipv4_address: 172.16.51.1
+            vpn0_tloc02_ipv4_subnet_mask: 255.255.255.0
+            vpn0_tloc02_tunnel_color: mpls
+            vpn0_tloc02_tunnel_restrict: true
+            vpn0_tloc02_tunnel_ipsec_preference: 50
+            vpn0_tloc02_tunnel_weight: 1
+            vpn0_tloc02_tunnel_group: 200
+            vpn0_tloc02_tunnel_vmanage_connection_preference: 5
+            vpn10_lan_if_name: GigabitEthernet3
+            vpn10_lan_if_description: vpn10 AI inferencing LAN
+            vpn10_lan_if_shutdown: false
+            vpn10_lan_if_ipv4_address: 10.50.10.2
+            vpn10_lan_if_ipv4_subnet_mask: 255.255.255.0
+            vpn10_Lo10_if_ipv4_address: 10.0.50.1
+            vpn10_Lo10_if_shutdown: false
+            vpn10_bgp_router_id: 10.0.50.1
+            vpn10_bgp_as_number: 4000000001
+            vpn10_bgp_ipv4_neighbor1_address: 10.50.10.10
+            vpn10_bgp_ipv4_neighbor1_shutdown: false
+            vpn10_bgp_ipv4_neighbor1_remote_as: 64600
+            vpn10_bgp_ipv4_neighbor1_password: cisco123
+            vpn11_lan_if_name: GigabitEthernet4
+            vpn11_lan_if_description: vpn11 GPU cluster LAN
+            vpn11_lan_if_shutdown: false
+            vpn11_lan_if_ipv4_address: 10.50.11.2
+            vpn11_lan_if_ipv4_subnet_mask: 255.255.255.0
+            vpn11_ipv4_route1_prefix: 0.0.0.0
+            vpn11_ipv4_route1_subnet_mask: 0.0.0.0
+            vpn512_oob_if_name: GigabitEthernet8
+            vpn512_oob_if_shutdown: false
+        - chassis_id: C8K-8B4C2E35-5F9C-22FD-BAC3-1161680F5432
+          tags:
+            - ai_dc_secondary
+          configuration_group: dc_hub
+          configuration_group_deploy: true
+          device_variables:
+            system_ip: 10.0.2.2
+            host_name: sd-ai-dc-c8kv-02
+            site_id: 500
+            pseudo_commit_timer: 300
+            system_latitude: 41.8781
+            system_longitude: -87.6298
+            system_location: Chicago-AI-DC
+            timezone: America/Chicago
+            system_description: Chicago AI Data Centre - GPU inferencing hub (secondary)
+            global_cdp_enable: true
+            global_ip_domain_lookup_enable: true
+            global_lldp_enable: false
+            ntp_server_source_interface: GigabitEthernet1
+            snmp_shutdown: false
+            snmp_contact: netops@acme-mfg.com
+            snmp_location: Chicago-AI-DC
+            vpn0_primary_dns: 172.16.1.254
+            vpn0_secondary_dns: 172.16.2.254
+            vpn0_default_gw1: 172.16.50.254
+            vpn0_default_gw2: 172.16.51.254
+            vpn0_tloc01_if_name: GigabitEthernet1
+            vpn0_tloc01_if_description: tloc01 biz-internet
+            vpn0_tloc01_if_shutdown: false
+            vpn0_tloc01_shaping_rate: 1000000
+            vpn0_tloc01_ipv4_address: 172.16.50.2
+            vpn0_tloc01_ipv4_subnet_mask: 255.255.255.0
+            vpn0_tloc01_tunnel_color: biz-internet
+            vpn0_tloc01_tunnel_restrict: false
+            vpn0_tloc01_tunnel_ipsec_preference: 100
+            vpn0_tloc01_tunnel_weight: 1
+            vpn0_tloc01_tunnel_group: 100
+            vpn0_tloc01_tunnel_vmanage_connection_preference: 5
+            vpn0_tloc02_if_name: GigabitEthernet2
+            vpn0_tloc02_if_description: tloc02 mpls
+            vpn0_tloc02_if_shutdown: false
+            vpn0_tloc02_shaping_rate: 1000000
+            vpn0_tloc02_ipv4_address: 172.16.51.2
+            vpn0_tloc02_ipv4_subnet_mask: 255.255.255.0
+            vpn0_tloc02_tunnel_color: mpls
+            vpn0_tloc02_tunnel_restrict: true
+            vpn0_tloc02_tunnel_ipsec_preference: 50
+            vpn0_tloc02_tunnel_weight: 1
+            vpn0_tloc02_tunnel_group: 200
+            vpn0_tloc02_tunnel_vmanage_connection_preference: 5
+            vpn10_lan_if_name: GigabitEthernet3
+            vpn10_lan_if_description: vpn10 AI inferencing LAN
+            vpn10_lan_if_shutdown: false
+            vpn10_lan_if_ipv4_address: 10.50.10.3
+            vpn10_lan_if_ipv4_subnet_mask: 255.255.255.0
+            vpn10_Lo10_if_ipv4_address: 10.0.50.2
+            vpn10_Lo10_if_shutdown: false
+            vpn11_lan_if_name: GigabitEthernet4
+            vpn11_lan_if_description: vpn11 GPU cluster LAN
+            vpn11_lan_if_shutdown: false
+            vpn11_lan_if_ipv4_address: 10.50.11.3
+            vpn11_lan_if_ipv4_subnet_mask: 255.255.255.0
+            vpn11_ipv4_route1_prefix: 0.0.0.0
+            vpn11_ipv4_route1_subnet_mask: 0.0.0.0
+            vpn512_oob_if_name: GigabitEthernet8
+            vpn512_oob_if_shutdown: false
